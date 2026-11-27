@@ -1,7 +1,7 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
-    ".NETStandard,Version=v2.1": {
+    "netstandard2.1": {
       "BepInEx.Analyzers/1.0.8": {
         "type": "package"
       },
@@ -177,7 +177,7 @@
           }
         }
       },
-      "Newtonsoft.Json/13.0.3": {
+      "Newtonsoft.Json/13.0.4": {
         "type": "package",
         "compile": {
           "lib/netstandard2.0/Newtonsoft.Json.dll": {
@@ -654,11 +654,12 @@
           }
         }
       },
-      "UnityEngine.Modules/2022.3.62": {
+      "UnityEngine.Modules/6000.3.26": {
         "type": "package",
         "compile": {
           "lib/netstandard2.0/UnityEngine.AIModule.dll": {},
           "lib/netstandard2.0/UnityEngine.AccessibilityModule.dll": {},
+          "lib/netstandard2.0/UnityEngine.AdaptivePerformanceModule.dll": {},
           "lib/netstandard2.0/UnityEngine.AndroidJNIModule.dll": {},
           "lib/netstandard2.0/UnityEngine.AnimationModule.dll": {},
           "lib/netstandard2.0/UnityEngine.AssetBundleModule.dll": {},
@@ -673,22 +674,32 @@
           "lib/netstandard2.0/UnityEngine.DirectorModule.dll": {},
           "lib/netstandard2.0/UnityEngine.GIModule.dll": {},
           "lib/netstandard2.0/UnityEngine.GameCenterModule.dll": {},
+          "lib/netstandard2.0/UnityEngine.GraphicsStateCollectionSerializerModule.dll": {},
           "lib/netstandard2.0/UnityEngine.GridModule.dll": {},
+          "lib/netstandard2.0/UnityEngine.HierarchyCoreModule.dll": {},
+          "lib/netstandard2.0/UnityEngine.HierarchyModule.dll": {},
           "lib/netstandard2.0/UnityEngine.HotReloadModule.dll": {},
           "lib/netstandard2.0/UnityEngine.IMGUIModule.dll": {},
+          "lib/netstandard2.0/UnityEngine.IdentifiersModule.dll": {},
           "lib/netstandard2.0/UnityEngine.ImageConversionModule.dll": {},
+          "lib/netstandard2.0/UnityEngine.InputForUIModule.dll": {},
           "lib/netstandard2.0/UnityEngine.InputLegacyModule.dll": {},
           "lib/netstandard2.0/UnityEngine.InputModule.dll": {},
           "lib/netstandard2.0/UnityEngine.JSONSerializeModule.dll": {},
           "lib/netstandard2.0/UnityEngine.LocalizationModule.dll": {},
+          "lib/netstandard2.0/UnityEngine.MarshallingModule.dll": {},
+          "lib/netstandard2.0/UnityEngine.MultiplayerModule.dll": {},
           "lib/netstandard2.0/UnityEngine.ParticleSystemModule.dll": {},
           "lib/netstandard2.0/UnityEngine.PerformanceReportingModule.dll": {},
           "lib/netstandard2.0/UnityEngine.Physics2DModule.dll": {},
+          "lib/netstandard2.0/UnityEngine.PhysicsBackendPhysXModule.dll": {},
           "lib/netstandard2.0/UnityEngine.PhysicsModule.dll": {},
-          "lib/netstandard2.0/UnityEngine.ProfilerModule.dll": {},
           "lib/netstandard2.0/UnityEngine.PropertiesModule.dll": {},
+          "lib/netstandard2.0/UnityEngine.RenderAs2DModule.dll": {},
           "lib/netstandard2.0/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll": {},
           "lib/netstandard2.0/UnityEngine.ScreenCaptureModule.dll": {},
+          "lib/netstandard2.0/UnityEngine.ShaderRuntimeModule.dll": {},
+          "lib/netstandard2.0/UnityEngine.ShaderVariantAnalyticsModule.dll": {},
           "lib/netstandard2.0/UnityEngine.SharedInternalsModule.dll": {},
           "lib/netstandard2.0/UnityEngine.SpriteMaskModule.dll": {},
           "lib/netstandard2.0/UnityEngine.SpriteShapeModule.dll": {},
@@ -708,8 +719,8 @@
           "lib/netstandard2.0/UnityEngine.UnityAnalyticsCommonModule.dll": {},
           "lib/netstandard2.0/UnityEngine.UnityAnalyticsModule.dll": {},
           "lib/netstandard2.0/UnityEngine.UnityConnectModule.dll": {},
+          "lib/netstandard2.0/UnityEngine.UnityConsentModule.dll": {},
           "lib/netstandard2.0/UnityEngine.UnityCurlModule.dll": {},
-          "lib/netstandard2.0/UnityEngine.UnityTestProtocolModule.dll": {},
           "lib/netstandard2.0/UnityEngine.UnityWebRequestAssetBundleModule.dll": {},
           "lib/netstandard2.0/UnityEngine.UnityWebRequestAudioModule.dll": {},
           "lib/netstandard2.0/UnityEngine.UnityWebRequestModule.dll": {},
@@ -717,6 +728,7 @@
           "lib/netstandard2.0/UnityEngine.UnityWebRequestWWWModule.dll": {},
           "lib/netstandard2.0/UnityEngine.VFXModule.dll": {},
           "lib/netstandard2.0/UnityEngine.VRModule.dll": {},
+          "lib/netstandard2.0/UnityEngine.VectorGraphicsModule.dll": {},
           "lib/netstandard2.0/UnityEngine.VehiclesModule.dll": {},
           "lib/netstandard2.0/UnityEngine.VideoModule.dll": {},
           "lib/netstandard2.0/UnityEngine.VirtualTexturingModule.dll": {},
@@ -728,11 +740,11 @@
           "lib/netstandard2.0/_._": {}
         }
       },
-      "Zehs.REPOLib/2.1.0": {
+      "Zehs.REPOLib/4.5.1": {
         "type": "package",
         "dependencies": {
           "BepInEx.Core": "5.4.21",
-          "Newtonsoft.Json": "13.0.3"
+          "Newtonsoft.Json": "13.0.4"
         },
         "compile": {
           "lib/netstandard2.1/REPOLib.dll": {
@@ -991,10 +1003,10 @@
         "monomod.utils.nuspec"
       ]
     },
-    "Newtonsoft.Json/13.0.3": {
-      "sha512": "HrC5BXdl00IP9zeV+0Z848QWPAoCr9P3bDEZguI+gkLcBKAOxix/tLEAAHC+UvDNPv4a2d18lOReHMOagPa+zQ==",
+    "Newtonsoft.Json/13.0.4": {
+      "sha512": "pdgNNMai3zv51W5aq268sujXUyx7SNdE2bj1wZcWjAQrKMFZV260lbqYop1d2GM67JI1huLRwxo9ZqnfF/lC6A==",
       "type": "package",
-      "path": "newtonsoft.json/13.0.3",
+      "path": "newtonsoft.json/13.0.4",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1016,7 +1028,7 @@
         "lib/netstandard1.3/Newtonsoft.Json.xml",
         "lib/netstandard2.0/Newtonsoft.Json.dll",
         "lib/netstandard2.0/Newtonsoft.Json.xml",
-        "newtonsoft.json.13.0.3.nupkg.sha512",
+        "newtonsoft.json.13.0.4.nupkg.sha512",
         "newtonsoft.json.nuspec",
         "packageIcon.png"
       ]
@@ -2758,14 +2770,15 @@
         "system.threading.tasks.nuspec"
       ]
     },
-    "UnityEngine.Modules/2022.3.62": {
-      "sha512": "zpu5dELUCFt7Rvvzp50iTrfVusJg+2gmlcaytGEoHYuIP+AOv57X272czjp+sA8N1onPo/IiHFnOEFtT9rLJBA==",
+    "UnityEngine.Modules/6000.3.26": {
+      "sha512": "Mx0mOCfWFwx2o+0u9M5p0vWfiOxW0gJo3jeeHgovQpec1q96yOpfEjMP0urXofRLlJ6Du0nCemk7yUKzkNQXgQ==",
       "type": "package",
-      "path": "unityengine.modules/2022.3.62",
+      "path": "unityengine.modules/6000.3.26",
       "files": [
         ".nupkg.metadata",
         "lib/net35/UnityEngine.AIModule.dll",
         "lib/net35/UnityEngine.AccessibilityModule.dll",
+        "lib/net35/UnityEngine.AdaptivePerformanceModule.dll",
         "lib/net35/UnityEngine.AndroidJNIModule.dll",
         "lib/net35/UnityEngine.AnimationModule.dll",
         "lib/net35/UnityEngine.AssetBundleModule.dll",
@@ -2780,22 +2793,32 @@
         "lib/net35/UnityEngine.DirectorModule.dll",
         "lib/net35/UnityEngine.GIModule.dll",
         "lib/net35/UnityEngine.GameCenterModule.dll",
+        "lib/net35/UnityEngine.GraphicsStateCollectionSerializerModule.dll",
         "lib/net35/UnityEngine.GridModule.dll",
+        "lib/net35/UnityEngine.HierarchyCoreModule.dll",
+        "lib/net35/UnityEngine.HierarchyModule.dll",
         "lib/net35/UnityEngine.HotReloadModule.dll",
         "lib/net35/UnityEngine.IMGUIModule.dll",
+        "lib/net35/UnityEngine.IdentifiersModule.dll",
         "lib/net35/UnityEngine.ImageConversionModule.dll",
+        "lib/net35/UnityEngine.InputForUIModule.dll",
         "lib/net35/UnityEngine.InputLegacyModule.dll",
         "lib/net35/UnityEngine.InputModule.dll",
         "lib/net35/UnityEngine.JSONSerializeModule.dll",
         "lib/net35/UnityEngine.LocalizationModule.dll",
+        "lib/net35/UnityEngine.MarshallingModule.dll",
+        "lib/net35/UnityEngine.MultiplayerModule.dll",
         "lib/net35/UnityEngine.ParticleSystemModule.dll",
         "lib/net35/UnityEngine.PerformanceReportingModule.dll",
         "lib/net35/UnityEngine.Physics2DModule.dll",
+        "lib/net35/UnityEngine.PhysicsBackendPhysXModule.dll",
         "lib/net35/UnityEngine.PhysicsModule.dll",
-        "lib/net35/UnityEngine.ProfilerModule.dll",
         "lib/net35/UnityEngine.PropertiesModule.dll",
+        "lib/net35/UnityEngine.RenderAs2DModule.dll",
         "lib/net35/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
         "lib/net35/UnityEngine.ScreenCaptureModule.dll",
+        "lib/net35/UnityEngine.ShaderRuntimeModule.dll",
+        "lib/net35/UnityEngine.ShaderVariantAnalyticsModule.dll",
         "lib/net35/UnityEngine.SharedInternalsModule.dll",
         "lib/net35/UnityEngine.SpriteMaskModule.dll",
         "lib/net35/UnityEngine.SpriteShapeModule.dll",
@@ -2815,8 +2838,8 @@
         "lib/net35/UnityEngine.UnityAnalyticsCommonModule.dll",
         "lib/net35/UnityEngine.UnityAnalyticsModule.dll",
         "lib/net35/UnityEngine.UnityConnectModule.dll",
+        "lib/net35/UnityEngine.UnityConsentModule.dll",
         "lib/net35/UnityEngine.UnityCurlModule.dll",
-        "lib/net35/UnityEngine.UnityTestProtocolModule.dll",
         "lib/net35/UnityEngine.UnityWebRequestAssetBundleModule.dll",
         "lib/net35/UnityEngine.UnityWebRequestAudioModule.dll",
         "lib/net35/UnityEngine.UnityWebRequestModule.dll",
@@ -2824,6 +2847,7 @@
         "lib/net35/UnityEngine.UnityWebRequestWWWModule.dll",
         "lib/net35/UnityEngine.VFXModule.dll",
         "lib/net35/UnityEngine.VRModule.dll",
+        "lib/net35/UnityEngine.VectorGraphicsModule.dll",
         "lib/net35/UnityEngine.VehiclesModule.dll",
         "lib/net35/UnityEngine.VideoModule.dll",
         "lib/net35/UnityEngine.VirtualTexturingModule.dll",
@@ -2832,6 +2856,7 @@
         "lib/net35/UnityEngine.dll",
         "lib/net45/UnityEngine.AIModule.dll",
         "lib/net45/UnityEngine.AccessibilityModule.dll",
+        "lib/net45/UnityEngine.AdaptivePerformanceModule.dll",
         "lib/net45/UnityEngine.AndroidJNIModule.dll",
         "lib/net45/UnityEngine.AnimationModule.dll",
         "lib/net45/UnityEngine.AssetBundleModule.dll",
@@ -2846,22 +2871,32 @@
         "lib/net45/UnityEngine.DirectorModule.dll",
         "lib/net45/UnityEngine.GIModule.dll",
         "lib/net45/UnityEngine.GameCenterModule.dll",
+        "lib/net45/UnityEngine.GraphicsStateCollectionSerializerModule.dll",
         "lib/net45/UnityEngine.GridModule.dll",
+        "lib/net45/UnityEngine.HierarchyCoreModule.dll",
+        "lib/net45/UnityEngine.HierarchyModule.dll",
         "lib/net45/UnityEngine.HotReloadModule.dll",
         "lib/net45/UnityEngine.IMGUIModule.dll",
+        "lib/net45/UnityEngine.IdentifiersModule.dll",
         "lib/net45/UnityEngine.ImageConversionModule.dll",
+        "lib/net45/UnityEngine.InputForUIModule.dll",
         "lib/net45/UnityEngine.InputLegacyModule.dll",
         "lib/net45/UnityEngine.InputModule.dll",
         "lib/net45/UnityEngine.JSONSerializeModule.dll",
         "lib/net45/UnityEngine.LocalizationModule.dll",
+        "lib/net45/UnityEngine.MarshallingModule.dll",
+        "lib/net45/UnityEngine.MultiplayerModule.dll",
         "lib/net45/UnityEngine.ParticleSystemModule.dll",
         "lib/net45/UnityEngine.PerformanceReportingModule.dll",
         "lib/net45/UnityEngine.Physics2DModule.dll",
+        "lib/net45/UnityEngine.PhysicsBackendPhysXModule.dll",
         "lib/net45/UnityEngine.PhysicsModule.dll",
-        "lib/net45/UnityEngine.ProfilerModule.dll",
         "lib/net45/UnityEngine.PropertiesModule.dll",
+        "lib/net45/UnityEngine.RenderAs2DModule.dll",
         "lib/net45/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
         "lib/net45/UnityEngine.ScreenCaptureModule.dll",
+        "lib/net45/UnityEngine.ShaderRuntimeModule.dll",
+        "lib/net45/UnityEngine.ShaderVariantAnalyticsModule.dll",
         "lib/net45/UnityEngine.SharedInternalsModule.dll",
         "lib/net45/UnityEngine.SpriteMaskModule.dll",
         "lib/net45/UnityEngine.SpriteShapeModule.dll",
@@ -2881,8 +2916,8 @@
         "lib/net45/UnityEngine.UnityAnalyticsCommonModule.dll",
         "lib/net45/UnityEngine.UnityAnalyticsModule.dll",
         "lib/net45/UnityEngine.UnityConnectModule.dll",
+        "lib/net45/UnityEngine.UnityConsentModule.dll",
         "lib/net45/UnityEngine.UnityCurlModule.dll",
-        "lib/net45/UnityEngine.UnityTestProtocolModule.dll",
         "lib/net45/UnityEngine.UnityWebRequestAssetBundleModule.dll",
         "lib/net45/UnityEngine.UnityWebRequestAudioModule.dll",
         "lib/net45/UnityEngine.UnityWebRequestModule.dll",
@@ -2890,6 +2925,7 @@
         "lib/net45/UnityEngine.UnityWebRequestWWWModule.dll",
         "lib/net45/UnityEngine.VFXModule.dll",
         "lib/net45/UnityEngine.VRModule.dll",
+        "lib/net45/UnityEngine.VectorGraphicsModule.dll",
         "lib/net45/UnityEngine.VehiclesModule.dll",
         "lib/net45/UnityEngine.VideoModule.dll",
         "lib/net45/UnityEngine.VirtualTexturingModule.dll",
@@ -2898,6 +2934,7 @@
         "lib/net45/UnityEngine.dll",
         "lib/netstandard2.0/UnityEngine.AIModule.dll",
         "lib/netstandard2.0/UnityEngine.AccessibilityModule.dll",
+        "lib/netstandard2.0/UnityEngine.AdaptivePerformanceModule.dll",
         "lib/netstandard2.0/UnityEngine.AndroidJNIModule.dll",
         "lib/netstandard2.0/UnityEngine.AnimationModule.dll",
         "lib/netstandard2.0/UnityEngine.AssetBundleModule.dll",
@@ -2912,22 +2949,32 @@
         "lib/netstandard2.0/UnityEngine.DirectorModule.dll",
         "lib/netstandard2.0/UnityEngine.GIModule.dll",
         "lib/netstandard2.0/UnityEngine.GameCenterModule.dll",
+        "lib/netstandard2.0/UnityEngine.GraphicsStateCollectionSerializerModule.dll",
         "lib/netstandard2.0/UnityEngine.GridModule.dll",
+        "lib/netstandard2.0/UnityEngine.HierarchyCoreModule.dll",
+        "lib/netstandard2.0/UnityEngine.HierarchyModule.dll",
         "lib/netstandard2.0/UnityEngine.HotReloadModule.dll",
         "lib/netstandard2.0/UnityEngine.IMGUIModule.dll",
+        "lib/netstandard2.0/UnityEngine.IdentifiersModule.dll",
         "lib/netstandard2.0/UnityEngine.ImageConversionModule.dll",
+        "lib/netstandard2.0/UnityEngine.InputForUIModule.dll",
         "lib/netstandard2.0/UnityEngine.InputLegacyModule.dll",
         "lib/netstandard2.0/UnityEngine.InputModule.dll",
         "lib/netstandard2.0/UnityEngine.JSONSerializeModule.dll",
         "lib/netstandard2.0/UnityEngine.LocalizationModule.dll",
+        "lib/netstandard2.0/UnityEngine.MarshallingModule.dll",
+        "lib/netstandard2.0/UnityEngine.MultiplayerModule.dll",
         "lib/netstandard2.0/UnityEngine.ParticleSystemModule.dll",
         "lib/netstandard2.0/UnityEngine.PerformanceReportingModule.dll",
         "lib/netstandard2.0/UnityEngine.Physics2DModule.dll",
+        "lib/netstandard2.0/UnityEngine.PhysicsBackendPhysXModule.dll",
         "lib/netstandard2.0/UnityEngine.PhysicsModule.dll",
-        "lib/netstandard2.0/UnityEngine.ProfilerModule.dll",
         "lib/netstandard2.0/UnityEngine.PropertiesModule.dll",
+        "lib/netstandard2.0/UnityEngine.RenderAs2DModule.dll",
         "lib/netstandard2.0/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
         "lib/netstandard2.0/UnityEngine.ScreenCaptureModule.dll",
+        "lib/netstandard2.0/UnityEngine.ShaderRuntimeModule.dll",
+        "lib/netstandard2.0/UnityEngine.ShaderVariantAnalyticsModule.dll",
         "lib/netstandard2.0/UnityEngine.SharedInternalsModule.dll",
         "lib/netstandard2.0/UnityEngine.SpriteMaskModule.dll",
         "lib/netstandard2.0/UnityEngine.SpriteShapeModule.dll",
@@ -2947,8 +2994,8 @@
         "lib/netstandard2.0/UnityEngine.UnityAnalyticsCommonModule.dll",
         "lib/netstandard2.0/UnityEngine.UnityAnalyticsModule.dll",
         "lib/netstandard2.0/UnityEngine.UnityConnectModule.dll",
+        "lib/netstandard2.0/UnityEngine.UnityConsentModule.dll",
         "lib/netstandard2.0/UnityEngine.UnityCurlModule.dll",
-        "lib/netstandard2.0/UnityEngine.UnityTestProtocolModule.dll",
         "lib/netstandard2.0/UnityEngine.UnityWebRequestAssetBundleModule.dll",
         "lib/netstandard2.0/UnityEngine.UnityWebRequestAudioModule.dll",
         "lib/netstandard2.0/UnityEngine.UnityWebRequestModule.dll",
@@ -2956,20 +3003,21 @@
         "lib/netstandard2.0/UnityEngine.UnityWebRequestWWWModule.dll",
         "lib/netstandard2.0/UnityEngine.VFXModule.dll",
         "lib/netstandard2.0/UnityEngine.VRModule.dll",
+        "lib/netstandard2.0/UnityEngine.VectorGraphicsModule.dll",
         "lib/netstandard2.0/UnityEngine.VehiclesModule.dll",
         "lib/netstandard2.0/UnityEngine.VideoModule.dll",
         "lib/netstandard2.0/UnityEngine.VirtualTexturingModule.dll",
         "lib/netstandard2.0/UnityEngine.WindModule.dll",
         "lib/netstandard2.0/UnityEngine.XRModule.dll",
         "lib/netstandard2.0/UnityEngine.dll",
-        "unityengine.modules.2022.3.62.nupkg.sha512",
+        "unityengine.modules.6000.3.26.nupkg.sha512",
         "unityengine.modules.nuspec"
       ]
     },
-    "Zehs.REPOLib/2.1.0": {
-      "sha512": "Aa7WiC9ty2owtqkUI6AcCiv8X/jxP3Byu7wHXst+V0XKRnUo/nuUfkwIWH0CKimxEOW5c9ebfGlHmP3ZIt5MWQ==",
+    "Zehs.REPOLib/4.5.1": {
+      "sha512": "l/lqA0hbsduFQ8XT9OeA/T3/YKjtueQnQ8nbkT8nMnw0lKYkLKs1MeHVGfcPXaUMlHp7StDGQwIwclp/ZxUFhQ==",
       "type": "package",
-      "path": "zehs.repolib/2.1.0",
+      "path": "zehs.repolib/4.5.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -2977,20 +3025,20 @@
         "icon.png",
         "lib/netstandard2.1/REPOLib.dll",
         "lib/netstandard2.1/REPOLib.xml",
-        "zehs.repolib.2.1.0.nupkg.sha512",
+        "zehs.repolib.4.5.1.nupkg.sha512",
         "zehs.repolib.nuspec"
       ]
     }
   },
   "projectFileDependencyGroups": {
-    ".NETStandard,Version=v2.1": [
+    "netstandard2.1": [
       "BepInEx.Analyzers >= 1.*",
       "BepInEx.AssemblyPublicizer.MSBuild >= 0.4.1",
       "BepInEx.Core >= 5.*",
       "Linkoid.Repo.Plugin.Build >= *",
       "R.E.P.O.GameLibs.Steam >= *-*",
-      "UnityEngine.Modules >= 2022.3.62",
-      "Zehs.REPOLib >= 2.*"
+      "UnityEngine.Modules >= 6000.3.26",
+      "Zehs.REPOLib >= 4.*"
     ]
   },
   "packageFolders": {
@@ -3000,11 +3048,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "H:\\Dragonclaw repo modding\\Custom Scripts\\DragonClawLib\\DragonClawLib.csproj",
+      "projectUniqueName": "H:\\REPO Modding\\Custom Scripts\\DragonClawLib\\DragonClawLib.csproj",
       "projectName": "DragonClawLib",
-      "projectPath": "H:\\Dragonclaw repo modding\\Custom Scripts\\DragonClawLib\\DragonClawLib.csproj",
+      "projectPath": "H:\\REPO Modding\\Custom Scripts\\DragonClawLib\\DragonClawLib.csproj",
       "packagesPath": "C:\\Users\\DragonKing\\.nuget\\packages\\",
-      "outputPath": "H:\\Dragonclaw repo modding\\Custom Scripts\\DragonClawLib\\obj\\",
+      "outputPath": "H:\\REPO Modding\\Custom Scripts\\DragonClawLib\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -3026,6 +3074,7 @@
       },
       "frameworks": {
         "netstandard2.1": {
+          "framework": "netstandard2.1",
           "targetAlias": "netstandard2.1",
           "projectReferences": {}
         }
@@ -3040,10 +3089,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "10.0.300"
     },
     "frameworks": {
       "netstandard2.1": {
+        "framework": "netstandard2.1",
         "targetAlias": "netstandard2.1",
         "dependencies": {
           "BepInEx.Analyzers": {
@@ -3076,11 +3126,11 @@
             "include": "Compile",
             "suppressParent": "All",
             "target": "Package",
-            "version": "[2022.3.62, )"
+            "version": "[6000.3.26, )"
           },
           "Zehs.REPOLib": {
             "target": "Package",
-            "version": "[2.*, )"
+            "version": "[4.*, )"
           }
         },
         "imports": [
@@ -3099,7 +3149,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.315\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.301\\RuntimeIdentifierGraph.json"
       }
     }
   }

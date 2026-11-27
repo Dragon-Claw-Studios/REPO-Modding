@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "H:\\Dragonclaw repo modding\\Custom Scripts\\DragonClawLib\\DragonClawLib.csproj": {}
+    "H:\\REPO Modding\\Custom Scripts\\DragonClawLib\\DragonClawLib.csproj": {}
   },
   "projects": {
-    "H:\\Dragonclaw repo modding\\Custom Scripts\\DragonClawLib\\DragonClawLib.csproj": {
+    "H:\\REPO Modding\\Custom Scripts\\DragonClawLib\\DragonClawLib.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "H:\\Dragonclaw repo modding\\Custom Scripts\\DragonClawLib\\DragonClawLib.csproj",
+        "projectUniqueName": "H:\\REPO Modding\\Custom Scripts\\DragonClawLib\\DragonClawLib.csproj",
         "projectName": "DragonClawLib",
-        "projectPath": "H:\\Dragonclaw repo modding\\Custom Scripts\\DragonClawLib\\DragonClawLib.csproj",
+        "projectPath": "H:\\REPO Modding\\Custom Scripts\\DragonClawLib\\DragonClawLib.csproj",
         "packagesPath": "C:\\Users\\DragonKing\\.nuget\\packages\\",
-        "outputPath": "H:\\Dragonclaw repo modding\\Custom Scripts\\DragonClawLib\\obj\\",
+        "outputPath": "H:\\REPO Modding\\Custom Scripts\\DragonClawLib\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -33,6 +33,7 @@
         },
         "frameworks": {
           "netstandard2.1": {
+            "framework": "netstandard2.1",
             "targetAlias": "netstandard2.1",
             "projectReferences": {}
           }
@@ -47,10 +48,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.300"
       },
       "frameworks": {
         "netstandard2.1": {
+          "framework": "netstandard2.1",
           "targetAlias": "netstandard2.1",
           "dependencies": {
             "BepInEx.Analyzers": {
@@ -83,11 +85,11 @@
               "include": "Compile",
               "suppressParent": "All",
               "target": "Package",
-              "version": "[2022.3.62, )"
+              "version": "[6000.3.26, )"
             },
             "Zehs.REPOLib": {
               "target": "Package",
-              "version": "[2.*, )"
+              "version": "[4.*, )"
             }
           },
           "imports": [
@@ -106,7 +108,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.315\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.301\\RuntimeIdentifierGraph.json"
         }
       }
     }
